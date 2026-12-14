@@ -198,9 +198,9 @@ export class Game {
       this.throttle = 0;
       this.brakeUntil = this.now + 6;
     } else if (cmd === 'left') {
-      this.steer = 1;
+      this.steer = -1; // increasing heading is a right turn in the driver's frame
     } else if (cmd === 'right') {
-      this.steer = -1;
+      this.steer = 1;
     } else if (cmd === 'straight') {
       this.steer = 0;
     } else if (cmd === 'boost') {
